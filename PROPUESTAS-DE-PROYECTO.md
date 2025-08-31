@@ -10,4 +10,4 @@ https://udistritaleduco-my.sharepoint.com/:b:/g/personal/sagualterosb_udistrital
 https://udistritaleduco-my.sharepoint.com/:b:/g/personal/oepenas_udistrital_edu_co/EX72B5-sv2lKvJnqdP7E-1gBc5q269oKsl9nSFJKe-ECiw?e=i7i4Wf
 ## JUAN PABLO SARMIENTO RAMÍREZ - 20221020138
 ### Enlace de la presentación:
-https://www.canva.com/design/DAGxRw2dgN8/l1xhJiner3XBJTJ4jKAbzg/edit?utm_content=DAGxRw2dgN8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+https://udistritaleduco-my.sharepoint.com/personal/jpsarmientor_udistrital_edu_co/Documents/PropuestaIndividual%201.pdf
