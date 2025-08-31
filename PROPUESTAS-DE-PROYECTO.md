@@ -5,3 +5,6 @@ https://udistritaleduco-my.sharepoint.com/:b:/g/personal/szamudiod_udistrital_ed
 ## SANTIAGO ANTONIO GUALTEROS BUSTOS - 20221020039
 ### Enlace de la presentación:
 https://udistritaleduco-my.sharepoint.com/:b:/g/personal/sagualterosb_udistrital_edu_co/EWh5eYwLp7dAqKZF6Kh-xEsBE_5vSsmKiTjPybsPc7OHvA?e=dV9MW0
+## OMAR ESTEBAN PEÑA SANCHEZ - 20222020108
+### Enlace de la presentación:
+https://udistritaleduco-my.sharepoint.com/:f:/g/personal/oepenas_udistrital_edu_co/EvEkxr_sq0NFs5r1mALO-JkBBhn0yAVgwsWBKxjIoe8SfA?e=SNSXWP
