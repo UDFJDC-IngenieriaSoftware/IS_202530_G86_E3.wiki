@@ -8,3 +8,6 @@ https://udistritaleduco-my.sharepoint.com/:b:/g/personal/sagualterosb_udistrital
 ## OMAR ESTEBAN PEÑA SANCHEZ - 20222020108
 ### Enlace de la presentación:
 https://udistritaleduco-my.sharepoint.com/:f:/g/personal/oepenas_udistrital_edu_co/EvEkxr_sq0NFs5r1mALO-JkBBhn0yAVgwsWBKxjIoe8SfA?e=SNSXWP
+## JUAN PABLO SARMIENTO RAMÍREZ - 20221020138
+### Enlace de la presentación:
+https://www.canva.com/design/DAGxRw2dgN8/l1xhJiner3XBJTJ4jKAbzg/edit?utm_content=DAGxRw2dgN8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
